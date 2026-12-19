@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.receiptedit/receiptedit",
+  "title": "ReceiptEdit",
+  "description": "Invoice, receipt and EU e-invoice PDFs in 11 languages, plus US sales tax by state or ZIP. Free.",
+  "version": "1.1.0",
+  "websiteUrl": "https://receiptedit.com/developers/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://receiptedit.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. Bearer re_live_... key from https://receiptedit.com/account/developer raises the document limit from 5 a day to 300 a month.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
