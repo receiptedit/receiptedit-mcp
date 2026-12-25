@@ -15,6 +15,7 @@ This repository holds the public listing files for the hosted server. The server
 |---|---|
 | `get_state_sales_tax` | 2026 sales tax for a US state |
 | `get_zip_sales_tax` | Combined sales tax for a US ZIP code |
+| `get_tax_rate` | VAT and GST rates for 70+ countries |
 | `calculate_sales_tax` | Tax and total for an amount |
 | `list_document_layouts` | Available invoice and receipt layouts |
 | `calculate_document_totals` | Line, discount, tax and grand totals |
@@ -45,6 +46,8 @@ Cursor, VS Code and other clients (`mcp.json`):
   }
 }
 ```
+
+Cline: see [llms-install.md](llms-install.md) for the `cline_mcp_settings.json` entry.
 
 Gemini CLI:
 
